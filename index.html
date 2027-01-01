@@ -1,0 +1,508 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Xiujun Wang is a video codec and compression engineer at Temu, with experience at Shopee and Tencent. Explore his x265, SVT-AV1, FFmpeg and other open-source contributions.">
+<meta name="theme-color" content="#14233b">
+<title>Xiujun Wang — Video Codec &amp; Compression Engineer</title>
+<link rel="canonical" href="https://xiujunwang-dev.github.io/">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Xiujun Wang — Video Codec &amp; Compression Engineer">
+<meta property="og:description" content="Xiujun Wang is a video codec and compression engineer at Temu, with experience at Shopee and Tencent. Explore his x265, SVT-AV1, FFmpeg and other open-source contributions.">
+<meta property="og:url" content="https://xiujunwang-dev.github.io/">
+<meta property="og:site_name" content="Xiujun Wang">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Xiujun Wang — Video Codec &amp; Compression Engineer">
+<meta name="twitter:description" content="Xiujun Wang is a video codec and compression engineer at Temu, with experience at Shopee and Tencent. Explore his x265, SVT-AV1, FFmpeg and other open-source contributions.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": "https://xiujunwang-dev.github.io/",
+  "name": "Xiujun Wang — Video Codec & Compression Engineer",
+  "mainEntity": {
+    "@type": "Person",
+    "@id": "https://xiujunwang-dev.github.io/#person",
+    "name": "Xiujun Wang",
+    "url": "https://xiujunwang-dev.github.io/",
+    "jobTitle": "Video Codec & Compression Engineer",
+    "sameAs": [
+      "https://github.com/xiujunwang-dev",
+      "https://www.linkedin.com/in/xiujun-wang-057a1a290/"
+    ],
+    "knowsAbout": [
+      "Video coding",
+      "HEVC",
+      "AV1",
+      "AVC",
+      "AVIF",
+      "Encoder optimization",
+      "Rate-distortion optimization",
+      "Open-source codecs",
+      "Video quality enhancement",
+      "Video denoising",
+      "Multimedia systems",
+      "FFmpeg",
+      "SIMD optimization"
+    ],
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Wuhan University"
+    }
+  }
+}
+</script>
+<style>
+:root{color-scheme:light;--bg:#f5f7fa;--surface:#fff;--ink:#14243a;--muted:#526175;--rule:#dce4ee;--accent:#285bac;--tint:#edf3fc;--mono:ui-monospace,SFMono-Regular,Consolas,monospace;--shadow:0 10px 30px #13233c09}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:95px}
+body{background:var(--bg);color:var(--ink);margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-underline-offset:4px;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2px}a:focus-visible,summary:focus-visible{outline:3px solid #6995ef;outline-offset:4px;border-radius:4px}
+.wrap{max-width:1220px;padding:0 42px;margin:auto}
+header{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;gap:28px;padding:19px 0;background:var(--bg);border-bottom:1px solid var(--rule)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:750;color:var(--ink);font-size:15px;letter-spacing:-.3px;text-decoration:none;white-space:nowrap}.brand-mark{display:grid;place-items:center;background:#263c60;color:white;border-radius:9px;width:34px;height:34px;font-size:12px;letter-spacing:.2px}
+nav{display:flex;align-items:center;gap:23px;flex-wrap:wrap}nav a{font-size:13px;color:var(--muted);text-decoration:none;font-weight:600}nav a:hover{color:var(--ink)}nav a:last-child{border:1px solid var(--rule);padding:6px 12px;border-radius:7px}
+.hero{position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(250px,.65fr);gap:44px;align-items:center;padding:52px 48px;margin:30px 0 0;background:linear-gradient(125deg,#14233b,#1b3659);color:white;border-radius:22px}
+.hero::after{content:"";position:absolute;inset:0 0 0 auto;width:54%;pointer-events:none;background:repeating-linear-gradient(0deg,transparent 0 43px,#a9bdd211 43px 44px),repeating-linear-gradient(90deg,transparent 0 43px,#a9bdd211 43px 44px);mask-image:linear-gradient(90deg,transparent,black)}.hero>div,.hero aside{position:relative;z-index:1;min-width:0}
+h1{font-size:clamp(49px,6vw,76px);font-weight:740;letter-spacing:-.065em;line-height:1.03;margin:0 0 15px;color:white}.role{font-size:clamp(19px,2.2vw,25px);font-weight:550;letter-spacing:-.025em;line-height:1.3;color:#bfd6ff;margin:0 0 19px}.intro{color:#d1dceb;font-size:16px;line-height:1.73;max-width:640px;margin:0 0 24px}
+.links{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.links a{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:650;text-decoration:none;padding:9px 15px;border:1px solid var(--rule);border-radius:8px;color:var(--ink);transition:background .15s ease}.links a:hover{background:var(--tint)}.hero .links{gap:10px}.hero .links a{color:#f1f5fc;border-color:#7186a5;background:#ffffff09}.hero .links .primary{background:#fff;color:#172c49;border-color:white}.hero .links a:hover{background:#d8e7ff;color:#14233b}
+.profile{background:#ffffff0d;border:1px solid #ffffff27;border-radius:16px;padding:24px 24px}.profile dl{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:18px 15px}.profile dl div:last-child{grid-column:1/-1}.profile dl div:last-child{border-top:1px solid #ffffff27;padding-top:16px}.profile dt{font:11px/1.5 var(--mono);text-transform:uppercase;letter-spacing:.055em;color:#b0c2db;margin:0 0 5px}.profile dd{margin:0;font-size:15px;line-height:1.5;color:#fff;font-weight:620}
+.impact{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--rule);border-radius:15px;margin:18px 0 10px;background:var(--surface);box-shadow:var(--shadow)}.impact-item{padding:24px 26px;min-width:0}.impact-item+.impact-item{border-left:1px solid var(--rule)}.impact strong{display:block;color:var(--accent);font-size:clamp(30px,4vw,45px);letter-spacing:-.06em;line-height:1.05;font-weight:760;font-variant-numeric:tabular-nums}.impact span{display:block;font-size:14px;font-weight:650;margin:8px 0 3px;color:var(--ink)}.impact small{display:block;font-size:12px;color:var(--muted);line-height:1.5}
+section{padding:54px 0;border-bottom:1px solid var(--rule)}h2{font-size:clamp(28px,3.2vw,38px);font-weight:730;line-height:1.18;letter-spacing:-.045em;margin:0 0 10px;color:var(--ink)}.section-intro{font-size:15px;max-width:790px;margin:0 0 24px;color:var(--muted)}
+.case-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:26px}.case{min-width:0;border:1px solid var(--rule);border-radius:15px;background:var(--surface);padding:24px 26px;box-shadow:var(--shadow);display:flex;flex-direction:column}.case.featured{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(190px,260px);align-items:center;gap:26px;padding:30px}.case-area{font:600 11px/1.5 var(--mono);letter-spacing:.01em;color:var(--accent);margin:0 0 10px}.case h3{font-size:21px;font-weight:720;line-height:1.3;letter-spacing:-.025em;margin:0 0 12px}.case p:not(.case-area){font-size:15px;color:var(--muted);margin:0 0 11px}.case .case-source{margin-top:auto;padding-top:9px;margin-bottom:0!important}.case-source a{font-size:13px;font-weight:650;text-decoration:none}.case-source a::after{content:" ↗"}.case-source a:hover{text-decoration:underline}.case-measure{background:var(--tint);border:1px solid var(--rule);padding:23px 21px;border-radius:12px}.case-measure strong{display:block;font-size:37px;line-height:1.1;letter-spacing:-.055em;color:var(--accent);font-weight:750}.case-measure span{display:block;font-weight:650;margin:8px 0;font-size:15px}.case-measure p{font-size:12px!important;line-height:1.55;margin:0!important}
+.status-heading{font-size:19px;font-weight:700;margin:30px 0 12px;letter-spacing:-.02em}.projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;align-items:start}.project{background:var(--surface);padding:20px 22px;border:1px solid var(--rule);border-radius:13px;min-width:0;box-shadow:var(--shadow)}.project h3{font-size:20px;font-weight:700;line-height:1.3;letter-spacing:-.025em;margin:0}.project h3 a{color:var(--ink);text-decoration:none}.project h3 a:hover{color:var(--accent);text-decoration:underline}.kind{font-size:12px;line-height:1.5;color:var(--muted);margin:4px 0 12px}.project ul{padding:0;margin:0;list-style:none}.project li{margin:0;padding:8px 0;border-top:1px solid var(--rule);font-size:14px;line-height:1.45;overflow-wrap:anywhere}.project li:first-child{border-top:0;padding-top:0}.project li a{color:var(--ink);text-decoration:none}.project li a:hover{color:var(--accent);text-decoration:underline}.ref{font:11px/1.4 var(--mono);color:var(--muted);white-space:normal;overflow-wrap:anywhere}.subrefs{display:block;font-size:12px;color:var(--muted);margin:4px 0 0}.project-more{border-top:1px solid var(--rule);margin-top:5px;padding-top:10px}.project-more summary{cursor:pointer;color:var(--accent);font-size:13px;font-weight:650}.project-more[open] summary{margin-bottom:12px}.archive{border:1px solid var(--rule);background:var(--surface);border-radius:12px;padding:16px 20px;margin:20px 0 0}.archive summary{cursor:pointer;font-size:14px;font-weight:650;color:var(--ink)}.archive[open] summary{margin-bottom:14px}.archive .project{box-shadow:none}.scope{font-size:12px;color:var(--muted);margin:18px 0 0;max-width:850px}
+.experience{display:grid;gap:14px;margin-top:24px}.job{background:var(--surface);border:1px solid var(--rule);border-radius:14px;padding:25px 27px;display:grid;grid-template-columns:180px minmax(0,1fr);column-gap:30px;row-gap:6px;box-shadow:var(--shadow)}.job h3{grid-column:1;grid-row:1/span 2;margin:0;line-height:1.35;font-size:20px;font-weight:730;letter-spacing:-.025em}.job p{grid-column:2;margin:0;font-size:15px;color:var(--muted)}.job p:first-of-type{font-weight:650;color:var(--ink)}.job p+p{margin-top:7px}.job strong{color:var(--ink);font-weight:650}.job-results{grid-column:2;min-width:0;font-size:14.5px;color:var(--muted)}.job-results h4{font-size:15px;color:var(--ink);font-weight:730;letter-spacing:-.01em;margin:19px 0 8px}.job-results ul{padding-left:18px;margin:0}.job-results li{margin:7px 0;line-height:1.65}.job-results li::marker{color:var(--accent)}.experience-note{margin-top:16px;font-size:12px}
+.focus{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:24px}.focus article{border:1px solid var(--rule);border-radius:12px;background:var(--surface);padding:19px 22px}.focus h3{font-size:17px;letter-spacing:-.02em;font-weight:700;margin:0 0 7px}.focus p{font-size:14px;color:var(--muted);margin:0}
+#contact{border:0;margin:24px 0 0;border-radius:16px;background:#14233b;color:white;padding:34px}#contact h2{color:white}#contact p{color:#d1dceb;margin:0 0 19px;max-width:650px}#contact .links a{color:white;border-color:#7186a5;background:#ffffff09}#contact .links a:hover{background:#ffffff20}footer{padding:24px 0 34px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:15px;font-size:12px;color:var(--muted)}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#101725;--surface:#182336;--ink:#e8eef9;--muted:#b0bed2;--rule:#314057;--accent:#a1bfff;--tint:#202f48;--shadow:none}.brand-mark{background:#31486b}.hero{border:1px solid var(--rule)}}
+@media(max-width:860px){.wrap{padding:0 25px}header{gap:14px;align-items:flex-start;flex-direction:column;padding:13px 0}nav{gap:14px}nav a{font-size:12px}nav a:last-child{padding:0;border:0}.hero{padding:38px 32px;gap:24px;grid-template-columns:1fr}.profile dl{grid-template-columns:repeat(2,minmax(0,1fr))}.profile dl div:last-child{grid-column:auto;border:0;padding:0}.hero .intro{max-width:100%}.impact-item{padding:21px 17px}.job{grid-template-columns:145px minmax(0,1fr);gap:6px 19px}.case.featured{padding:23px}.case{padding:22px}}
+@media(max-width:580px){html{scroll-padding-top:22px}.wrap{padding:0 16px}header{position:relative;padding:14px 0 16px;gap:12px}.brand-mark{width:31px;height:31px}nav{gap:8px 15px}nav a{font-size:12px}.hero{margin-top:18px;padding:28px 21px;border-radius:16px;gap:21px}h1{font-size:45px;letter-spacing:-.06em}.role{font-size:20px}.intro{font-size:15px;line-height:1.64;margin-bottom:19px}.hero .links a{padding:8px 12px;font-size:13px}.profile{padding:17px 16px;border-radius:12px}.profile dl{gap:13px}.profile dt{font-size:10px}.profile dd{font-size:13px}.impact{grid-template-columns:1fr;gap:0;margin-top:13px}.impact-item{padding:16px 19px;display:grid;grid-template-columns:110px minmax(0,1fr);gap:3px 13px;align-items:center}.impact-item+.impact-item{border-left:0;border-top:1px solid var(--rule)}.impact strong{grid-row:1/span 2;font-size:31px}.impact span{margin:0;font-size:13px}.impact small{font-size:11px}.case-grid,.projects,.focus{grid-template-columns:1fr;gap:12px}.case.featured{grid-template-columns:1fr;gap:13px;padding:21px}.case{padding:20px}.case h3{font-size:19px}.case-measure{padding:15px}.case-measure strong{font-size:30px}.project{padding:18px}.job{display:block;padding:19px}.job h3{margin:0 0 8px}.job p{margin:6px 0}.job-results h4{margin-top:16px}.job-results li{font-size:14px}section{padding:38px 0}.section-intro{font-size:14px}.experience{gap:12px}.scope{font-size:12px}#contact{padding:25px 20px;margin-top:18px}#contact .links a{font-size:13px;overflow-wrap:anywhere;padding:8px 11px}.archive{padding:14px 16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media print{body{background:#fff;color:#172438}header{position:static}nav{display:none}.wrap{max-width:none;padding:0}.hero,#contact{background:#fff;color:#172438;border:1px solid #ccc}.hero h1,.hero .role,.hero .intro,.profile dt,.profile dd,#contact h2,#contact p{color:#172438}.hero .links a,#contact .links a{background:#fff;color:#172438}.hero::after{display:none}.project,.job,.case,.focus article{break-inside:avoid;box-shadow:none}.case-grid,.projects{display:block}.case,.project{margin:8px 0}section{padding:20px 0}.impact{display:none}}
+
+/* Mobile: compact, thumb-friendly reading layout. Desktop styles are unchanged. */
+.mobile-menu,.intro-toggle{display:none}
+@media(max-width:700px){
+  html{scroll-padding-top:76px}
+  body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+  .wrap{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
+  header{position:sticky;top:0;z-index:20;flex-direction:row;align-items:center;justify-content:space-between;gap:10px;padding:9px 0;background:var(--bg);min-height:63px}
+  .brand{min-height:44px;gap:9px;font-size:15px}
+  .brand-mark{width:32px;height:32px}
+  header:not(.mobile-nav-ready){flex-wrap:wrap}
+  header:not(.mobile-nav-ready) nav{width:100%;gap:4px 15px}
+  header:not(.mobile-nav-ready) nav a{padding:8px 0}
+  .mobile-nav-ready .mobile-menu{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:44px;padding:0 12px;border:1px solid var(--rule);border-radius:9px;color:var(--ink);background:var(--surface);font:inherit;cursor:pointer}
+  .mobile-menu span{font:650 13px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+  .menu-icon{display:inline-block;width:15px;height:12px;position:relative;border-top:1.5px solid currentColor;border-bottom:1.5px solid currentColor}
+  .menu-icon::after{content:"";position:absolute;left:0;right:0;top:4px;border-top:1.5px solid currentColor}
+  .mobile-nav-ready nav{display:none;position:absolute;top:calc(100% + 6px);right:0;left:0;padding:8px;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px;background:var(--surface);border:1px solid var(--rule);border-radius:13px;box-shadow:0 12px 30px #09182a25}
+  .mobile-nav-ready .mobile-menu[aria-expanded="true"]+nav{display:grid}
+  .mobile-nav-ready nav a,.mobile-nav-ready nav a:last-child{display:flex;align-items:center;min-height:44px;border:0;padding:9px 12px;font-size:14px;border-radius:7px;color:var(--ink)}
+  .mobile-nav-ready nav a:hover,.mobile-nav-ready nav a:focus-visible{background:var(--tint)}
+  button:focus-visible{outline:3px solid #6995ef;outline-offset:3px}
+  .hero{margin-top:12px;padding:24px 20px 20px;border-radius:18px;gap:19px}
+  .hero::after{width:85%;opacity:.65}
+  h1{font-size:clamp(36px,10.4vw,54px);line-height:1.05;letter-spacing:-.055em;margin-bottom:9px}
+  .role{font-size:clamp(17px,4.7vw,22px);line-height:1.35;margin-bottom:12px}
+  .intro{font-size:15px;line-height:1.62;margin-bottom:14px;max-width:none}
+  .intro.mobile-intro-ready:not(.expanded) .intro-more{display:none}
+  .mobile-intro-ready .intro-toggle{display:inline-flex;min-height:44px;align-items:center;padding:0 0 0 4px;vertical-align:middle;margin:-5px 0;color:#c7dbff;background:none;border:0;font:650 13px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+  .hero .links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+  .hero .links a{justify-content:center;min-height:44px;padding:8px 4px;font-size:13px;white-space:nowrap;border-radius:8px}
+  .profile{background:transparent;border:0;border-top:1px solid #ffffff2c;border-radius:0;padding:17px 0 0}
+  .profile dl{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px 10px}
+  .profile dt{font-size:10px;letter-spacing:.035em;margin-bottom:3px}
+  .profile dd{font-size:13px;line-height:1.4;overflow-wrap:anywhere}
+  
+  .impact{display:grid;grid-template-columns:1fr;border-radius:14px;margin:12px 0 0;box-shadow:none}
+  .impact-item{display:grid;grid-template-columns:minmax(84px, .85fr) minmax(0,1.7fr);gap:2px 12px;align-items:center;padding:13px 16px}
+  .impact-item+.impact-item{border-left:0;border-top:1px solid var(--rule)}
+  .impact strong{grid-row:1/span 2;font-size:clamp(27px,7.5vw,35px);white-space:nowrap}
+  .impact span{font-size:13px;line-height:1.4;margin:0}
+  .impact small{font-size:12px;line-height:1.45}
+  section{padding:34px 0}
+  h2{font-size:27px;letter-spacing:-.035em;line-height:1.17;margin-bottom:10px;overflow-wrap:break-word}
+  .section-intro{font-size:15px;line-height:1.6;margin-bottom:18px}
+  .case-grid,.projects,.focus{grid-template-columns:1fr;gap:10px;margin-top:18px}
+  .projects{margin-top:0}
+  .case,.case.featured,.project,.job,.focus article{padding:18px;border-radius:12px;box-shadow:none}
+  .case.featured{grid-template-columns:1fr;gap:13px}
+  .case-area{font-size:11px;margin-bottom:8px;line-height:1.5}
+  .case h3{font-size:19px;line-height:1.28;margin-bottom:10px}
+  .case p:not(.case-area){font-size:15px;line-height:1.65;overflow-wrap:break-word}
+  .case .case-source{padding-top:0}
+  .case-source a{display:inline-flex;align-items:center;min-height:44px;line-height:1.45;font-size:14px}
+  .case-measure{padding:15px}
+  .case-measure strong{font-size:30px}
+  .status-heading{margin:22px 0 10px;font-size:18px}
+  .project h3{font-size:19px}
+  .kind{font-size:13px;margin:4px 0 10px}
+  .project li{padding:10px 0;font-size:14px;line-height:1.5}
+  .project li:first-child{padding-top:4px}
+  .project-more{padding-top:0;margin-top:4px}
+  .project-more summary,.archive summary{min-height:44px;padding:12px 0;font-size:14px;line-height:1.45}
+  .project-more[open] summary{margin-bottom:3px}
+  .archive{padding:0 15px;margin-top:12px;border-radius:12px}
+  .archive[open]{padding-bottom:15px}
+  .archive .projects{margin-top:0}
+  .experience{gap:10px;margin-top:16px}
+  .job{display:block}
+  .job h3{font-size:20px;margin:0 0 7px}
+  .job p{font-size:15px;line-height:1.6;margin:5px 0}
+  .job-results h4{font-size:15px;margin:17px 0 7px}
+  .job-results li{font-size:14px;line-height:1.65;margin:8px 0}
+  .scope,.experience-note{font-size:12px;line-height:1.55}
+  #contact{padding:23px 19px;margin-top:16px;border-radius:14px}
+  #contact .links{gap:8px}
+  #contact .links a{min-height:44px;font-size:13px;max-width:100%;overflow-wrap:anywhere}
+  #contact .links a:first-child{flex-basis:100%}
+  footer{padding:20px 0 25px;gap:4px 12px}
+}
+@media(max-width:360px){
+  .wrap{padding-left:12px;padding-right:12px}
+  .hero{padding:21px 16px 17px}
+  .impact-item{padding:12px 13px;gap:2px 9px;grid-template-columns:minmax(94px,.9fr) minmax(0,1.7fr)}
+  .impact strong{font-size:27px}
+  .profile dl{gap:12px 9px}
+  .profile dd{font-size:12px}
+  .case,.case.featured,.project,.job,.focus article{padding:16px}
+}
+@media print{.mobile-menu,.intro-toggle{display:none!important}.intro-more{display:inline!important}}
+
+/* A restrained motion layer: no dependencies, no layout shifts. */
+.profile dl div:last-child{grid-column:1/-1}
+.reading-progress{position:absolute;left:0;right:0;bottom:-1px;height:2px;pointer-events:none;background:#719be2;transform:scaleX(var(--reading-progress,0));transform-origin:left center}
+@keyframes portfolio-enter{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes grid-drift{from{background-position:0 0,0 0}to{background-position:0 44px,44px 0}}
+@media(prefers-reduced-motion:no-preference){
+  .hero>div{animation:portfolio-enter .62s cubic-bezier(.2,.75,.25,1) both}
+  .hero .profile{animation:portfolio-enter .65s .09s cubic-bezier(.2,.75,.25,1) both}
+  .hero::after{animation:grid-drift 4.8s linear 1}
+  .impact-item{animation:portfolio-enter .55s .10s cubic-bezier(.2,.75,.25,1) both}
+  .impact-item:nth-child(2){animation-delay:.18s}
+  .impact-item:nth-child(3){animation-delay:.26s}
+  .case,.project,.job,.focus article{transition:transform .23s ease,border-color .23s ease,box-shadow .23s ease}
+  .links a,.mobile-menu{transition:background .18s ease,color .18s ease,border-color .18s ease,transform .18s ease}
+  .links a:active,.mobile-menu:active{transform:scale(.97)}
+  .mobile-nav-ready .mobile-menu[aria-expanded="true"]+nav{animation:portfolio-enter .20s ease-out both}
+}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+  .case:hover,.project:hover,.focus article:hover{transform:translateY(-3px);border-color:var(--accent);box-shadow:0 12px 26px #12233b12}
+  .links a:hover{transform:translateY(-2px)}
+}
+@media(max-width:700px){
+  .profile dl div:last-child{grid-column:1/-1;border-top:1px solid #ffffff22;padding-top:11px}
+}
+@media(prefers-reduced-motion:reduce){
+  .reading-progress,.hero>div,.hero .profile,.hero::after,.impact-item,.case,.project,.job,.focus article{animation:none!important;transition:none!important}
+}
+@media print{.reading-progress{display:none}.hero>div,.hero .profile,.hero::after,.impact-item{animation:none!important}}
+
+/* Illustrative codec visualization; the animation runs once and can be replayed. */
+.hero::after{animation:none!important}
+.hero .hero-side{display:flex;flex-direction:column;gap:14px;min-width:0}
+.hero .hero-side .profile{min-width:0;animation:none}
+.codec-visual{display:none;margin:0;min-width:0;background:#0b1c31a6;border:1px solid #90aed42e;border-radius:13px;padding:9px 12px 10px;box-shadow:inset 0 1px 0 #b4ceef0c}
+.codec-visual.codec-ready{display:block}
+.codec-caption{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-bottom:3px}
+.codec-caption>span{color:#c6d8f1;font:600 12px/1.4 var(--mono);letter-spacing:.015em}
+.codec-replay{appearance:none;border:0;background:transparent;color:#a8c4e9;font:550 11px/1.3 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;padding:7px 3px;min-width:44px;cursor:pointer;border-radius:4px}
+.codec-replay span{font-size:15px;vertical-align:-1px;margin-right:3px}
+.codec-replay:hover{color:#fff}
+.codec-replay:focus-visible{outline:2px solid #91baf8;outline-offset:2px}
+#codec-canvas{width:100%;height:auto;aspect-ratio:328/104;display:block;pointer-events:none}
+@media(prefers-reduced-motion:no-preference){.hero .hero-side{animation:portfolio-enter .65s .09s cubic-bezier(.2,.75,.25,1) both}}
+@media(max-width:860px){.hero .hero-side{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:14px}}
+@media(max-width:700px){.hero .hero-side{display:flex;gap:16px;align-items:stretch}.codec-visual{padding:7px 10px 8px;border-radius:11px}.codec-caption{margin:0}.codec-replay{min-height:44px}.hero .hero-side .profile{padding-top:13px}}
+@media(prefers-reduced-motion:reduce){.codec-replay{display:none}.hero .hero-side{animation:none!important}}
+@media print{.codec-visual{display:none!important}.hero .hero-side{display:block;animation:none!important}}
+
+.honors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.honors article,.toolkit{min-width:0;background:var(--surface);border:1px solid var(--rule);border-radius:12px;padding:20px 22px}
+.honors strong{display:block;font-size:25px;line-height:1.2;letter-spacing:-.04em;color:var(--accent);margin-bottom:8px}
+.honors h3,.toolkit h3{font-size:17px;font-weight:700;line-height:1.35;margin:0 0 6px;letter-spacing:-.02em}
+.honors p,.toolkit p{font-size:14px;line-height:1.6;color:var(--muted);margin:4px 0 0}
+.toolkit{margin-top:14px}
+.toolkit strong{color:var(--ink);font-weight:650}
+@media(max-width:700px){.honors{grid-template-columns:1fr;gap:10px}.honors article,.toolkit{padding:18px}.honors strong{font-size:23px}}
+@media print{.honors article,.toolkit{break-inside:avoid}}
+</style>
+<meta name="google-site-verification" content="WMPtIQPjwHnuAq6oswm1ReY4WOY92NoWIijzoOAq6UM" />
+</head>
+<body><div class="wrap">
+<header><a class="brand" href="#"><span class="brand-mark" aria-hidden="true">XW</span>Xiujun Wang</a><button class="mobile-menu" type="button" aria-expanded="false" aria-controls="main-nav"><span class="menu-icon" aria-hidden="true"></span><span>Menu</span></button><nav id="main-nav" aria-label="Main navigation"><a href="#engineering">Engineering work</a><a href="#contributions">Open source</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#research">Technical interests</a><a href="#contact">Contact</a></nav><div class="reading-progress" aria-hidden="true"></div></header>
+<main>
+<div class="hero">
+<div><h1>Xiujun Wang</h1><p class="role">Video Codec &amp; Compression Engineer</p><p class="intro">I work on video and image codec internals, with an emphasis on compression efficiency, encoder algorithms, and performance engineering.<span id="intro-more" class="intro-more"> My experience includes video and image compression, encoder performance, quality evaluation, and production multimedia systems. I contribute to x265, SVT-AV1, FFmpeg, OpenH264, and libvips.</span> <button class="intro-toggle" type="button" aria-expanded="false" aria-controls="intro-more">Read more</button></p>
+<div class="links"><a class="primary" href="https://github.com/xiujunwang-dev">GitHub</a><a href="https://www.linkedin.com/in/xiujun-wang-057a1a290">LinkedIn</a><a href="mailto:xiujunwang.dev@gmail.com">Email</a></div></div>
+<aside class="hero-side" aria-label="Professional overview">
+<figure class="codec-visual" aria-label="Illustration of inter prediction in a block-based video encoder">
+  <div class="codec-caption"><span>Inter prediction</span><button class="codec-replay" type="button" aria-label="Replay inter prediction animation" title="Replay animation"><span aria-hidden="true">↻</span> Replay</button></div>
+  <canvas id="codec-canvas" width="656" height="208" role="img" aria-label="A block match between a reference frame and the current frame, with block subdivisions and a motion vector.">Illustration of a reference frame, current frame, block partitioning and a motion vector.</canvas>
+</figure>
+<div class="profile"><dl><div><dt>Current company</dt><dd>Temu</dd></div><div><dt>Primary codecs</dt><dd>AV1 · HEVC · AVC · AVIF</dd></div><div><dt>Education</dt><dd>Wuhan University<br>Bachelor's &amp; Master's degrees</dd></div></dl></div></aside>
+</div>
+<div class="impact" aria-label="Selected benchmark results"><div class="impact-item"><strong>23–27%</strong><span>Lower HEVC BD-rate</span><small>Cumulative optimization vs. x265 in reported benchmarks.</small></div><div class="impact-item"><strong>20%</strong><span>Higher encoding speed</span><small>Reported HEVC encoding benchmark.</small></div><div class="impact-item"><strong>98%</strong><span>Higher analysis throughput (up to)</span><small>CTU analysis stage only; not full encoder speed.</small></div></div>
+<section id="engineering">
+<h2>Selected engineering work</h2>
+<p class="section-intro">Selected areas of engineering work in video coding, compression efficiency, and production multimedia systems.</p>
+<div class="case-grid">
+<article class="case featured">
+<div>
+<p class="case-area">HEVC · performance engineering</p>
+<h3>Encoder analysis performance</h3>
+<p>Improved encoder analysis throughput while maintaining bitstream compatibility.</p>
+</div>
+<div class="case-measure"><strong>Up to 98%</strong><span>higher CTU analysis throughput in testing</span><p>Analysis-stage measurement, not an end-to-end encoding speed claim.</p></div>
+</article>
+<article class="case">
+<p class="case-area">HEVC · compression efficiency</p>
+<h3>Inter coding optimization</h3>
+<p>Worked on improving compression efficiency and encoding performance.</p>
+</article>
+<article class="case">
+<p class="case-area">AVC / HEVC · video quality</p>
+<h3>Temporal processing</h3>
+<p>Improved coding efficiency and video quality through temporal processing.</p>
+</article>
+<article class="case">
+<p class="case-area">AVIF · image compression</p>
+<h3>Image codec optimization</h3>
+<p>Worked on compression efficiency, performance, and production quality evaluation.</p>
+</article>
+<article class="case">
+<p class="case-area">Media systems · production robustness</p>
+<h3>Multimedia reliability</h3>
+<p>Improved reliability and consistency in large-scale multimedia processing.</p>
+</article>
+</div>
+</section>
+<section id="contributions"><h2>Open-source contributions</h2><p class="section-intro">An upstream contribution record organized by project. Accepted work is listed separately from submissions that have not been verified as merged. Pull requests, historical merge requests and commits are linked to their original upstream records.</p>
+<h3 class="status-heading">Accepted upstream changes</h3><div class="projects">
+<article class="project"><div class="project-label"><h3><a href="https://github.com/Multicorewareinc/x265">x265</a></h3><p class="kind">HEVC / H.265 encoder · 14 merged PRs</p></div><ul><li><a href="https://github.com/Multicorewareinc/x265/pull/1073">search: eliminate redundant RDO calculations</a> <span class="ref">#1073</span></li><li><a href="https://github.com/Multicorewareinc/x265/pull/1067">Fix B-pyramid helper linkage and reconstruction test validation</a> <span class="ref">#1067</span></li><li><a href="https://github.com/Multicorewareinc/x265/pull/1062">Fix weighted reference row ranges and short-slice filter scheduling</a> <span class="ref">#1062</span></li></ul><details class="project-more"><summary>View 11 more changes</summary><ul><li><a href="https://github.com/Multicorewareinc/x265/pull/1054">Generate B-pyramid plans at compile time and test deferred reconstruction</a> <span class="ref">#1054</span></li><li><a href="https://github.com/Multicorewareinc/x265/pull/1043">Reduce hierarchical B-frame lookahead and non-reference filtering overhead</a> <span class="ref">#1043</span></li><li><a href="https://github.com/Multicorewareinc/x265/pull/1040">zones: fix frame QP application and multipass priority</a> <span class="ref">#1040</span></li><li><a href="https://github.com/Multicorewareinc/x265/pull/1024">AArch64: fix Neon and SVE forward DCT subtraction overflow</a> <span class="ref">#1024</span></li><li><a href="https://github.com/Multicorewareinc/x265/pull/1023">Sao neon inactive lanes</a> <span class="ref">#1023</span></li><li><a href="https://github.com/Multicorewareinc/x265/pull/1022">Psy cost 12bit overflow</a> <span class="ref">#1022</span></li><li><a href="https://github.com/Multicorewareinc/x265/pull/1003">search: skip redundant AMVP bit-cost comparisons</a> <span class="ref">#1003</span></li><li><a href="https://github.com/Multicorewareinc/x265/pull/989">Reuse local RDOQ rate costs and entropy flags</a> <span class="ref">#989</span></li><li><a href="https://github.com/Multicorewareinc/x265/pull/983">Fix PIR row SATD adjustment for VBV</a> <span class="ref">#983</span></li><li><a href="https://github.com/Multicorewareinc/x265/pull/980">Fix repeated encoder_headers calls accumulating NALs</a> <span class="ref">#980</span></li><li><a href="https://github.com/Multicorewareinc/x265/pull/978">sao: use the Cr SAO type when filtering the Cr plane</a> <span class="ref">#978</span></li></ul></details></article>
+<article class="project"><div class="project-label"><h3><a href="https://github.com/AOMediaCodec/SVT-AV1">SVT-AV1</a></h3><p class="kind">AV1 encoder · 11 accepted changes</p></div><ul><li><a href="https://github.com/AOMediaCodec/SVT-AV1/pull/3613">Optimize TPL 16x16 N4 residual DCT for NEON and SSE4.1</a> <span class="ref">#3613</span></li><li><a href="https://github.com/AOMediaCodec/SVT-AV1/pull/3605">ME: reduce SAD intermediate stores and scratch storage</a> <span class="ref">#3605</span></li><li><a href="https://github.com/AOMediaCodec/SVT-AV1/pull/3587">Fuse DC prediction and SAD in TPL source analysis</a> <span class="ref">#3587</span></li></ul><details class="project-more"><summary>View 8 more changes</summary><ul><li><a href="https://github.com/AOMediaCodec/SVT-AV1/pull/3566">NEON: fix scaled compound first predictor</a> <span class="ref">#3566</span></li><li><a href="https://github.com/AOMediaCodec/SVT-AV1/pull/3565">SSE4.1: remove redundant clearing in highbd scaled convolution</a> <span class="ref">#3565</span></li><li><a href="https://github.com/AOMediaCodec/SVT-AV1/pull/3564">Support 16x16 ROI offset maps</a> <span class="ref">#3564</span></li><li><a href="https://github.com/AOMediaCodec/SVT-AV1/pull/3555">api: reject null arguments before accessing encoder state</a> <span class="ref">#3555</span></li><li><a href="https://github.com/AOMediaCodec/SVT-AV1/commit/50449e1fd0d0cf249f121e742946161007e45730">enc_inter_prediction: set up chroma scale factors on demand</a> <span class="ref">· <a href="https://github.com/AOMediaCodec/SVT-AV1/pull/3545">historical MR !2827</a></span></li><li><a href="https://github.com/AOMediaCodec/SVT-AV1/commit/8b1e2f7b22d489afd1aff479deb91d8b73561732">SSE2: avoid the unused difference sum in high-bit-depth MSE</a> <span class="ref">· <a href="https://github.com/AOMediaCodec/SVT-AV1/pull/3546">historical MR !2828</a></span></li><li><a href="https://github.com/AOMediaCodec/SVT-AV1/commit/a12a86a9f24b34e7abcaa441c15aa3d4e726480e">fix: honor tier parameter in sequence header</a> <span class="ref">· <a href="https://github.com/AOMediaCodec/SVT-AV1/pull/3513">historical MR !2805</a></span><span class="subrefs"><a href="https://github.com/AOMediaCodec/SVT-AV1/commit/c111beb7f4b083d0a12b78c82417835224a9db33">fix: add braces around tier validation</a> · <a href="https://github.com/AOMediaCodec/SVT-AV1/commit/44e99b7876f30cf3f46ab99635b1f56cc30b683f">docs: clarify tier parameter values</a></span></li><li><a href="https://github.com/AOMediaCodec/SVT-AV1/commit/e6e7d4b861010bdb5cdd1dee1f74971106fe5a93">fix: use unaligned loads in SSE2 subpel variance</a> <span class="ref">· <a href="https://github.com/AOMediaCodec/SVT-AV1/pull/3508">historical MR !2800</a></span></li></ul></details></article>
+<article class="project"><div class="project-label"><h3><a href="https://github.com/FFmpeg/FFmpeg">FFmpeg</a></h3><p class="kind">Multimedia framework · 6 authored commits</p></div><ul><li><a href="https://github.com/FFmpeg/FFmpeg/commit/8acb9f7769d91ef248c6454ff09304fe76188f7d">tests/fate: cover HLS segment filename generation</a> <span class="ref">8acb9f7</span></li><li><a href="https://github.com/FFmpeg/FFmpeg/commit/09831a4151e5df3e7af8fe4a26f1b7e153378682">avformat/hlsenc: preserve dotted hosts in segment names</a> <span class="ref">09831a4</span></li><li><a href="https://github.com/FFmpeg/FFmpeg/commit/0f3d20ebf6f04a38fa83cee6189eec82e7e3fcba">avformat/cavsvideodec: reduce probe score for prefixed streams</a> <span class="ref">0f3d20e</span></li></ul><details class="project-more"><summary>View 3 more changes</summary><ul><li><a href="https://github.com/FFmpeg/FFmpeg/commit/9d3f0f2c585063e880b0da4230bad17618747899">doc/filters: fix gradients coordinates</a> <span class="ref">9d3f0f2</span></li><li><a href="https://github.com/FFmpeg/FFmpeg/commit/f88f1041a619aea745336557d1a9523233b45c61">avformat/hls: advance the init section read pointer</a> <span class="ref">f88f104</span></li><li><a href="https://github.com/FFmpeg/FFmpeg/commit/d85cdd25970e5101fa5848a4c0972af4b966e90e">avcodec/cavs: check reference frame before pointer arithmetic</a> <span class="ref">d85cdd2</span></li></ul></details></article>
+<article class="project"><div class="project-label"><h3><a href="https://github.com/cisco/openh264">OpenH264</a></h3><p class="kind">AVC / H.264 codec · 1 merged PR</p></div><ul><li><a href="https://github.com/cisco/openh264/pull/4041">Optimize AArch64 NEON 16x8 and 16x16 SAD</a> <span class="ref">#4041</span></li></ul></article>
+<article class="project"><div class="project-label"><h3><a href="https://github.com/libvips/libvips">libvips</a></h3><p class="kind">Image processing · 1 merged PR</p></div><ul><li><a href="https://github.com/libvips/libvips/pull/5343">heifsave: add encoder options string</a> <span class="ref">#5343</span></li></ul></article>
+</div>
+<h3 class="status-heading">Submitted work</h3><p class="section-intro">Open pull requests and other submissions whose current merge status has not been confirmed.</p>
+<div class="projects">
+<article class="project"><div class="project-label"><h3><a href="https://github.com/Multicorewareinc/x265">x265</a></h3><p class="kind">Open PR</p></div><ul><li><a href="https://github.com/Multicorewareinc/x265/pull/1096">Feature:support wavefront row analysis with one CABAC stream per slice</a> <span class="ref">#1096</span></li></ul></article><article class="project"><div class="project-label"><h3><a href="https://github.com/AOMediaCodec/SVT-AV1">SVT-AV1</a></h3><p class="kind">Open PRs</p></div><ul><li><a href="https://github.com/AOMediaCodec/SVT-AV1/pull/3629">IntraBC: reuse block hash lookups across Above and Left searches</a> <span class="ref">#3629</span></li><li><a href="https://github.com/AOMediaCodec/SVT-AV1/pull/3627">CDEF: reduce border initialization and copying during search</a> <span class="ref">#3627</span></li></ul></article><article class="project"><div class="project-label"><h3><a href="https://github.com/cisco/openh264">OpenH264</a></h3><p class="kind">Open PRs</p></div><ul><li><a href="https://github.com/cisco/openh264/pull/4067">Fix allocation alignment for non-power-of-two cache line sizes</a> <span class="ref">#4067</span></li><li><a href="https://github.com/cisco/openh264/pull/4049">Optimize AArch64 NEON four-candidate SAD</a> <span class="ref">#4049</span></li></ul></article><article class="project"><div class="project-label"><h3><a href="https://github.com/LMCache/LMCache">LMCache</a></h3><p class="kind">Open PR · KV cache compression</p></div><ul><li><a href="https://github.com/LMCache/LMCache/pull/7333">[Bugfix][Serde] Zero unused token slots in TurboQuant output</a> <span class="ref">#7333</span></li></ul></article>
+<article class="project"><div class="project-label"><h3><a href="https://aomedia.googlesource.com/aom/">libaom</a></h3><p class="kind">AV1 reference codec · Gerrit submissions; merge status unverified</p></div><ul><li><a href="https://aomedia-review.googlesource.com/c/aom/+/219061">Fix 4:3 resize sampling in the C scaler</a> <span class="ref">#219061</span></li><li><a href="https://aomedia-review.googlesource.com/c/aom/+/221681">test: Fix IntraBC convolution benchmark parameters</a> <span class="ref">#221681</span></li><li><a href="https://aomedia-review.googlesource.com/c/aom/+/221682">test: Cover IntraBC convolution boundaries and rounding</a> <span class="ref">#221682</span></li></ul><details class="project-more"><summary>View 1 more change</summary><ul><li><a href="https://aomedia-review.googlesource.com/c/aom/+/221683">av1: Use runtime dispatch for high bit-depth IntraBC</a> <span class="ref">#221683</span></li></ul></details></article>
+<article class="project"><div class="project-label"><h3><a href="https://mailman.videolan.org/listinfo/x264-devel">x264</a></h3><p class="kind">AVC / H.264 encoder · mailing-list submission; merge status unverified</p></div><ul><li>Two-patch series: fix input-frame recycling and threadpool shutdown races (September 2026)<span class="subrefs">Synchronize input-frame release and recycling · Check the exit flag under the run mutex</span></li></ul></article>
+<article class="project"><div class="project-label"><h3><a href="https://code.ffmpeg.org/FFmpeg/FFmpeg">FFmpeg</a></h3><p class="kind">Additional submission · merge status unverified</p></div><ul><li><a href="https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/24836">avformat: pass libcurl options to child connections</a> <span class="ref">#24836</span></li></ul></article>
+</div>
+<details class="archive"><summary>Earlier, superseded or closed-unmerged submissions</summary><p class="section-intro">Retained for transparency; not counted as accepted upstream changes.</p><div class="projects">
+<article class="project"><div class="project-label"><h3><a href="https://github.com/Multicorewareinc/x265">x265</a></h3><p class="kind">Closed without merge</p></div><ul><li><a href="https://github.com/Multicorewareinc/x265/pull/1012">search: skip transform for zero residual</a> <span class="ref">#1012</span></li><li><a href="https://github.com/Multicorewareinc/x265/pull/1009">lookahead: reuse matching lowres MC predictions</a> <span class="ref">#1009</span></li><li><a href="https://github.com/Multicorewareinc/x265/pull/1002">Avoid redundant MVP refinement and lookahead motion compensation</a> <span class="ref">#1002</span></li></ul><details class="project-more"><summary>View 2 more changes</summary><ul><li><a href="https://github.com/Multicorewareinc/x265/pull/990">rdoq: skip uncoded cost setup for trailing zero groups</a> <span class="ref">#990</span></li><li><a href="https://github.com/Multicorewareinc/x265/pull/984">Optimize local RDOQ rate and entropy calculations</a> <span class="ref">#984</span></li></ul></details></article>
+<article class="project"><div class="project-label"><h3><a href="https://github.com/AOMediaCodec/SVT-AV1">SVT-AV1</a></h3><p class="kind">Superseded by accepted ROI patch #3564</p></div><ul><li><a href="https://github.com/AOMediaCodec/SVT-AV1/pull/3523">Support 16x16 ROI offset maps (historical !2812)</a> <span class="ref">#3523</span></li></ul></article>
+<article class="project"><div class="project-label"><h3><a href="https://code.ffmpeg.org/FFmpeg/FFmpeg">FFmpeg</a></h3><p class="kind">Submission not counted as merged</p></div><ul><li><a href="https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/24774">avcodec/bsf/hevc_mp4toannexb: avoid duplicate in-band parameter sets</a> <span class="ref">#24774</span></li></ul></article>
+<article class="project"><div class="project-label"><h3><a href="https://github.com/LMCache/LMCache">LMCache</a></h3><p class="kind">Earlier closed submission</p></div><ul><li><a href="https://github.com/LMCache/LMCache/pull/7332">[Bugfix][Serde] Zero unused token slots in TurboQuant output</a> <span class="ref">#7332</span></li></ul></article>
+</div></details><p class="scope">Record checked in December 2026. Historical SVT-AV1 merge requests are grouped with their mainline commits; FFmpeg commits are listed individually. The list excludes personal forks, duplicate revisions and unverified claims of acceptance. Review links may change over time.</p></section>
+<section id="experience">
+<h2>Professional experience</h2>
+<p class="section-intro">Video and image compression, encoder development, video quality, and production multimedia systems.</p>
+<div class="experience">
+  <article class="job">
+    <h3>Temu</h3>
+    <p>2026 – Present · Video codec engineering</p>
+    <p>Video and image codec optimization.</p>
+  </article>
+  <article class="job">
+    <h3>Shopee</h3>
+    <p>Jul 2020 – 2026 · Video encoder / multimedia development</p>
+    <p>Developed and optimized AVC and HEVC encoders for VOD and live transcoding, with a focus on compression efficiency, performance and low latency.</p>
+    <div class="job-results">
+      <ul>
+        <li><strong>Compression efficiency:</strong> cumulative HEVC optimization delivered approximately 23–27% lower BD-rate compared with x265 in reported benchmarks.</li>
+        <li><strong>Encoder algorithms:</strong> worked on core coding algorithms and encoder efficiency. One reported optimization achieved approximately 5% lower BD-rate and 20% higher encoding speed.</li>
+        <li><strong>Performance engineering:</strong> optimized encoder performance, including up to 98% higher CTU analysis-stage throughput (not overall encoding speed).</li>
+        <li><strong>Live encoding:</strong> more than 60% encoding-time reduction in separate reported live benchmarks; end-to-end latency within 1.5 seconds in the tested low-latency mode.</li>
+      </ul>
+    </div>
+  </article>
+  <article class="job">
+    <h3>Tencent</h3>
+    <p>Jul 2018 – Jul 2020 · Video encoder / multimedia development</p>
+    <p>Worked on Tencent Cloud live streaming, video processing, encoder development, FFmpeg-based stream handling, and production quality and stability.</p>
+  </article>
+  <article class="job">
+    <h3>Video quality engineering</h3>
+    <p>Additional engineering experience across video R&amp;D roles</p>
+    <p>Worked on video quality enhancement, HDR/SDR processing, and AI-assisted quality assessment for production multimedia pipelines.</p>
+  </article>
+  <article class="job">
+    <h3>Multimedia systems</h3>
+    <p>Additional engineering experience across video R&amp;D roles</p>
+    <p>Helped build VOD, live transcoding, and server-side video editing systems from the ground up, integrating software and hardware encoding, FFmpeg, and scalable multimedia pipelines.</p>
+  </article>
+</div>
+<p class="section-intro experience-note">Performance figures are self-reported results from individual benchmark experiments, not independent guarantees or additive gains. Results depend on content, encoder configuration, and operating point.</p>
+</section>
+<section id="education">
+<h2>Education</h2>
+<div class="experience">
+  <article class="job">
+    <h3>Wuhan University</h3>
+    <p>Master's degree · Integrated Circuit Engineering (focus on video processing and multimedia systems)</p>
+    <p>Bachelor's degree · Electronic Science and Technology</p>
+  </article>
+</div>
+<h3 class="status-heading">Honors &amp; awards</h3>
+<div class="honors">
+  <article><strong>10th / 1,646</strong><h3>Alibaba Tianchi Competition</h3><p>Meteorological Data Navigation Aircraft Optimization Competition · 2018</p></article>
+  <article><strong>National First Prize</strong><h3>National Graduate Electronic Design Contest</h3><p>12th edition · 2017</p></article>
+</div>
+</section>
+<section id="research"><h2>Technical interests</h2><p class="section-intro">I am interested in improving practical encoder performance while maintaining reliable, reproducible quality.</p><div class="focus"><article><h3>Rate–distortion optimization</h3><p>Compression efficiency and encoder algorithm research.</p></article><article><h3>Temporal processing</h3><p>Temporal video processing and quality optimization.</p></article><article><h3>Performance engineering</h3><p>Encoder performance, hardware acceleration, and efficient computing.</p></article><article><h3>Image compression &amp; quality</h3><p>AVIF, encoder tuning, HDR/SDR processing, color-space management, perceptual quality evaluation, and reproducible BD-rate experiments.</p></article></div><div class="toolkit"><h3>Technical toolkit</h3><p><strong>Languages:</strong> C/C++, Go, Python, assembly</p><p><strong>Media and protocols:</strong> FFmpeg, NVENC, SVT-AV1, HLS, RTMP</p><p><strong>Quality assessment:</strong> PSNR, SSIM, VMAF</p></div></section>
+<section id="contact"><h2>Contact</h2><p>I'm interested in technical discussions about video coding, open-source codec development, and compression research.</p><div class="links"><a href="mailto:xiujunwang.dev@gmail.com">xiujunwang.dev@gmail.com</a><a href="https://github.com/xiujunwang-dev">GitHub</a><a href="https://www.linkedin.com/in/xiujun-wang-057a1a290">LinkedIn</a></div></section>
+</main><footer><span>© 2026 Xiujun Wang</span><span>Last updated December 2026</span></footer></div><script>
+(function(){
+  var header=document.querySelector('header'),menu=document.querySelector('.mobile-menu'),nav=document.getElementById('main-nav');
+  var intro=document.querySelector('.intro'),toggle=document.querySelector('.intro-toggle');
+  if(header&&menu&&nav){
+    header.classList.add('mobile-nav-ready');
+    function closeMenu(){menu.setAttribute('aria-expanded','false')}
+    menu.addEventListener('click',function(){menu.setAttribute('aria-expanded',String(menu.getAttribute('aria-expanded')!=='true'))});
+    nav.addEventListener('click',function(e){if(e.target.closest('a'))closeMenu()});
+    document.addEventListener('click',function(e){if(!header.contains(e.target))closeMenu()});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&menu.getAttribute('aria-expanded')==='true'){closeMenu();menu.focus()}});
+  }
+  if(intro&&toggle){
+    intro.classList.add('mobile-intro-ready');
+    toggle.addEventListener('click',function(){
+      var expanded=intro.classList.toggle('expanded');
+      toggle.setAttribute('aria-expanded',String(expanded));
+      toggle.textContent=expanded?'Read less':'Read more';
+    });
+  }
+})();
+</script>
+<script>
+(function(){
+  var reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
+  var header=document.querySelector('header');
+  if(header){
+    var pending=false;
+    function updateProgress(){
+      var max=document.documentElement.scrollHeight-window.innerHeight;
+      var progress=max>0?Math.max(0,Math.min(1,window.scrollY/max)):0;
+      header.style.setProperty('--reading-progress',String(progress));
+      pending=false;
+    }
+    function scheduleProgress(){
+      if(!pending){pending=true;window.requestAnimationFrame(updateProgress)}
+    }
+    window.addEventListener('scroll',scheduleProgress,{passive:true});
+    window.addEventListener('resize',scheduleProgress,{passive:true});
+    document.addEventListener('toggle',scheduleProgress,true);
+    scheduleProgress();
+  }
+  if(!reduced.matches&&'IntersectionObserver' in window&&'animate' in Element.prototype){
+    var observer=new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(!entry.isIntersecting)return;
+        observer.unobserve(entry.target);
+        if(reduced.matches||entry.target.contains(document.activeElement))return;
+        entry.target.animate([{opacity:.22,transform:'translateY(10px)'},{opacity:1,transform:'translateY(0)'}],{
+          duration:440,easing:'cubic-bezier(.2,.75,.25,1)',fill:'none'
+        });
+      });
+    },{threshold:.045});
+    document.querySelectorAll('.case,.project,.job,.focus article').forEach(function(card){observer.observe(card)});
+  }
+})();
+</script>
+<script>
+(function(){
+  var canvas=document.getElementById('codec-canvas');
+  if(!canvas||!canvas.getContext)return;
+  var ctx=canvas.getContext('2d');
+  if(!ctx)return;
+  var figure=canvas.closest('figure'),replay=figure.querySelector('.codec-replay');
+  var reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
+  var width=328,height=104,raf=0,started=0;
+  var ink='#b9ceec',line='#6986ad',accent='#79baf5',active='#84c6ff';
+  function clamp(x){return Math.max(0,Math.min(1,x))}
+  function ease(x){x=clamp(x);return x*x*(3-2*x)}
+  function segment(x1,y1,x2,y2,color,w){
+    ctx.strokeStyle=color;ctx.lineWidth=w||1;ctx.beginPath();ctx.moveTo(x1,y1);ctx.lineTo(x2,y2);ctx.stroke();
+  }
+  function label(text,x,y,color,size){
+    ctx.fillStyle=color;ctx.font='500 '+(size||12)+'px ui-monospace, SFMono-Regular, Consolas, monospace';ctx.fillText(text,x,y);
+  }
+  function arrow(x1,y1,x2,y2,color,head){
+    var a=Math.atan2(y2-y1,x2-x1);
+    segment(x1,y1,x2,y2,color,1.3);
+    segment(x2,y2,x2-head*Math.cos(a-.55),y2-head*Math.sin(a-.55),color,1.3);
+    segment(x2,y2,x2-head*Math.cos(a+.55),y2-head*Math.sin(a+.55),color,1.3);
+  }
+  function frame(x,y,isCurrent,p){
+    var cell=33,w=132,h=66;
+    ctx.fillStyle='#152c46';ctx.fillRect(x,y,w,h);
+    var shades=['#203a55','#294760','#233f59','#1d3550','#2b475f','#3c5871','#284760','#1e3750'];
+    for(var row=0;row<2;row++){
+      for(var col=0;col<4;col++){
+        ctx.fillStyle=shades[row*4+col];ctx.fillRect(x+col*cell,y+row*cell,cell,cell);
+      }
+    }
+    // The same synthetic patch moves one block down and right between the two pictures.
+    var bx=x+(isCurrent?2:1)*cell,by=y+(isCurrent?1:0)*cell;
+    ctx.fillStyle='#567c9e';ctx.fillRect(bx,by,cell,cell);
+    ctx.fillStyle='#7197b4';ctx.fillRect(bx+5,by+5,cell-10,cell-10);
+    ctx.fillStyle='#86abc4';ctx.fillRect(bx+9,by+8,cell-18,cell-16);
+    ctx.strokeStyle='#6986ad80';ctx.lineWidth=.65;ctx.strokeRect(x+.5,y+.5,w-1,h-1);
+    for(var i=1;i<4;i++)segment(x+i*cell,y,x+i*cell,y+h,'#6885aa88',.7);
+    segment(x,y+cell,x+w,y+cell,'#6885aa88',.7);
+    // An illustrative quadtree subdivision in the current picture.
+    if(isCurrent){
+      var alpha=.35+.5*ease((p-.08)/.32);ctx.globalAlpha=alpha;
+      [[0,0],[3,0],[1,1]].forEach(function(c){
+        var sx=x+c[0]*cell,sy=y+c[1]*cell;
+        segment(sx+cell/2,sy,sx+cell/2,sy+cell,line,.75);
+        segment(sx,sy+cell/2,sx+cell,sy+cell/2,line,.75);
+      });
+      ctx.globalAlpha=1;
+    }
+    var match=isCurrent?ease((p-.25)/.28):ease((p-.02)/.2);
+    ctx.globalAlpha=.35+.65*match;ctx.strokeStyle=active;ctx.lineWidth=1.5;
+    ctx.strokeRect(bx+.8,by+.8,cell-1.6,cell-1.6);ctx.globalAlpha=1;
+  }
+  function draw(p){
+    var scale=Math.min(2,window.devicePixelRatio||1);
+    var w=Math.round(width*scale),h=Math.round(height*scale);
+    if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h}
+    ctx.setTransform(w/width,0,0,h/height,0,0);
+    ctx.clearRect(0,0,width,height);
+    label('Reference t−1',8,13,ink,11.5);
+    label('Current t',188,13,ink,11.5);
+    var y=23;
+    frame(8,y,false,p);frame(188,y,true,p);
+    ctx.globalAlpha=.55+.45*ease((p-.18)/.25);
+    arrow(147,y+33,180,y+33,accent,5);
+    ctx.globalAlpha=1;
+    // Motion vectors point from the current block to its matching reference position.
+    var v=ease((p-.48)/.40),cx=188+82.5,cy=y+49.5,rx=188+49.5,ry=y+16.5;
+    ctx.strokeStyle='#a3caff';ctx.lineWidth=1;ctx.setLineDash([3,3]);
+    ctx.globalAlpha=.25+.75*v;ctx.strokeRect(188+33.5,y+.5,32,32);ctx.setLineDash([]);
+    ctx.globalAlpha=1;
+    if(v>.02){arrow(cx,cy,cx+(rx-cx)*v,cy+(ry-cy)*v,'#d1eaff',5)}
+    label('Motion vector',188,101,'#a9d4fc',10.5);
+  }
+  function tick(now){
+    var p=Math.min(1,(now-started)/3700);
+    draw(p);if(p<1)raf=requestAnimationFrame(tick);else raf=0;
+  }
+  function play(){
+    if(raf){cancelAnimationFrame(raf);raf=0}
+    if(reduced.matches){draw(1);return}
+    started=performance.now();draw(0);raf=requestAnimationFrame(tick);
+  }
+  figure.classList.add('codec-ready');
+  replay.addEventListener('click',play);
+  if(reduced.addEventListener)reduced.addEventListener('change',function(){if(raf){cancelAnimationFrame(raf);raf=0}draw(1)});
+  play();
+})();
+</script></body></html>
+
